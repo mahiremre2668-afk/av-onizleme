@@ -300,7 +300,8 @@ select{appearance:none;-webkit-appearance:none;padding-right:48px;cursor:pointer
 
 @media (max-width:860px){
   .ust-bar{height:64px}
-  .marka img{height:36px}
+  .marka{gap:10px}
+  .marka img{height:32px} /* kare geçici logo (T7a1) eskisinden geniş: 390 px’te ad EN’e yapışmasın */
   .marka b{font-size:17px}
   .dugme-ust{min-height:44px;padding:0 16px;font-size:14px}
   .dil{min-width:40px}
